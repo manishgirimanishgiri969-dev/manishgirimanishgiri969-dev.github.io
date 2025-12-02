@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Indian Forms Portal</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f9f9f9;
+            color: #333;
+        }
+        header {
+            background-color: #007bff;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-size: 24px;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .search-bar {
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        #searchInput {
+            width: 100%;
+            max-width: 400px;
+            padding: 10px;
+            font-size: 16px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: white;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        th, td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+        th {
+            background-color: #f2f2f2;
+        }
+        .download-btn {
+            background-color: #28a745;
+            color: white;
+            padding: 8px 12px;
+            text-decoration: none;
+            border-radius: 4px;
+            display: inline-block;
+        }
+        .download-btn:hover {
+            background-color: #218838;
+        }
+        footer {
+            background-color: #007bff;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin-top: 20px;
+        }
+        @media (max-width: 768px) {
+            table, thead, tbody, th, td, tr {
+                display: block;
+            }
+            th {
+                display: none;
+            }
+            tr {
+                margin-bottom: 20px;
+                border: 1px solid #ddd;
+                border-radius: 4px;
+                padding: 10px;
+                background-color: white;
+            }
+            td {
+                display: block;
+                text-align: right;
+                position: relative;
+                padding-left: 50%;
+            }
+            td:before {
+                content: attr(data-label);
+                position: absolute;
+                left: 10px;
+                width: 45%;
+                padding-right: 10px;
+                white-space: nowrap;
+                font-weight: bold;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>All India Government Forms – Download Free</h1>
+    </header>
+    <div class="container">
+        <div class="search-bar">
+            <input type="text" id="searchInput" placeholder="Search forms by name...">
+        </div>
+        <table id="formsTable">
+            <thead>
+                <tr>
+                    <th>Form Name</th>
+                    <th>State/Central</th>
+                    <th>Short Description</th>
+                    <th>Download</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td data-label="Form Name">Income Certificate Form</td>
+                    <td data-label="State/Central">State</td>
+                    <td data-label="Short Description">Application for income certificate for various purposes.</td>
+                    <td data-label="Download"><a href="downloads/form1.pdf" class="download-btn">Download</a></td>
+                </tr>
+                <tr>
+                    <td data-label="Form Name">Caste Certificate Form</td>
+                    <td data-label="State/Central">State</td>
+                    <td data-label="Short Description">Form to apply for caste certificate.</td>
+                    <td data-label="Download"><a href="downloads/form2.pdf" class="download-btn">Download</a></td>
+                </tr>
+                <tr>
+                    <td data-label="Form Name">Birth Certificate Application</td>
+                    <td data-label="State/Central">State</td>
+                    <td data-label="Short Description">Application for birth certificate registration.</td>
+                    <td data-label="Download"><a href="downloads/form3.pdf" class="download-btn">Download</a></td>
+                </tr>
+                <tr>
+                    <td data-label="Form Name">Ration Card Form</td>
+                    <td data-label="State/Central">State</td>
+                    <td data-label="Short Description">Form for applying or updating ration card.</td>
+                    <td data-label="Download"><a href="downloads/form4.pdf" class="download-btn">Download</a></td>
+                </tr>
+                <tr>
+                    <td data-label="Form Name">PAN Card Form</td>
+                    <td data-label="State/Central">Central</td>
+                    <td data-label="Short Description">Application for Permanent Account Number card.</td>
+                    <td data-label="Download"><a href="downloads/form5.pdf" class="download-btn">Download</a></td>
+                </tr>
+                <tr>
+                    <td data-label="Form Name">Aadhaar Update Form</td>
+                    <td data-label="State/Central">Central</td>
+                    <td data-label="Short Description">Form to update Aadhaar details.</td>
+                    <td data-label="Download"><a href="downloads/form6.pdf" class="download-btn">Download</a></td>
+                </tr>
+                <tr>
+                    <td data-label="Form Name">Domicile Certificate Form</td>
+                    <td data-label="State/Central">State</td>
+                    <td data-label="Short Description">Application for domicile certificate.</td>
+                    <td data-label="Download"><a href="downloads/form7.pdf" class="download-btn">Download</a></td>
+                </tr>
+                <tr>
+                    <td data-label="Form Name">Disability Certificate Form</td>
+                    <td data-label="State/Central">State</td>
+                    <td data-label="Short Description">Form for disability certificate application.</td>
+                    <td data-label="Download"><a href="downloads/form8.pdf" class="download-btn">Download</a></td>
+                </tr>
+                <tr>
+                    <td data-label="Form Name">Land Mutation Form</td>
+                    <td data-label="State/Central">State</td>
+                    <td data-label="Short Description">Form for land mutation registration.</td>
+                    <td data-label="Download"><a href="downloads/form9.pdf" class="download-btn">Download</a></td>
+                </tr>
+                <tr>
+                    <td data-label="Form Name">Driving Licence Application</td>
+                    <td data-label="State/Central">State</td>
+                    <td data-label="Short Description">Application for driving licence.</td>
+                    <td data-label="Download"><a href="downloads/form10.pdf" class="download-btn">Download</a></td>
+                </tr>
+                <tr>
+                    <td data-label="Form Name">Voter ID Form</td>
+                    <td data-label="State/Central">Central</td>
+                    <td data-label="Short Description">Form for voter ID card application.</td>
+                    <td data-label="Download"><a href="downloads/form11.pdf" class="download-btn">Download</a></td>
+                </tr>
+                <tr>
+                    <td data-label="Form Name">RRB / SSC / Railway Forms</td>
+                    <td data-label="State/Central">Central</td>
+                    <td data-label="Short Description">Application forms for railway and SSC exams.</td>
+                    <td data-label="Download"><a href="downloads/form12.pdf" class="download-btn">Download</a></td>
+                </tr>
+                <tr>
+                    <td data-label="Form Name">Pension Application Form</td>
+                    <td data-label="State/Central">Central</td>
+                    <td data-label="Short Description">Form for pension application.</td>
+                    <td data-label="Download"><a href="downloads/form13.pdf" class="download-btn">Download</a></td>
+                </tr>
+                <tr>
+                    <td data-label="Form Name">Marriage Certificate Form</td>
+                    <td data-label="State/Central">State</td>
+                    <td data-label="Short Description">Application for marriage certificate.</td>
+                    <td data-label="Download"><a href="downloads/form14.pdf" class="download-btn">Download</a></td>
+                </tr>
+                <tr>
+                    <td data-label="Form Name">Death Certificate Application</td>
+                    <td data-label="State/Central">State</td>
+                    <td data-label="Short Description">Form to apply for death certificate.</td>
+                    <td data-label="Download"><a href="downloads/form15.pdf" class="download-btn">Download</a></td>
+                </tr>
+                <tr>
+                    <td data-label="Form Name">GST Registration Form</td>
+                    <td data-label="State/Central">Central</td>
+                    <td data-label="Short Description">Form for Goods and Services Tax registration.</td>
+                    <td data-label="Download"><a href="downloads/form16.pdf" class="download-btn">Download</a></td>
+                </tr>
+                <tr>
+                    <td data-label="Form Name">Passport Application Form</td>
+                    <td data-label="State/Central">Central</td>
+                    <td data-label="Short Description">Application for Indian passport.</td>
+                    <td data-label="Download"><a href="downloads/form17.pdf" class="download-btn">Download</a></td>
+                </tr>
+                <tr>
+                    <td data-label="Form Name">Electricity Connection Form</td>
+                    <td data-label="State/Central">State</td>
+                    <td data-label="Short Description">Form for new electricity connection.</td>
+                    <td data-label="Download"><a href="downloads/form18.pdf" class="download-btn">Download</a></td>
+                </tr>
+                <tr>
+                    <td data-label="Form Name">Water Connection Form</td>
+                    <td data-label="State/Central">State</td>
+                    <td data-label="Short Description">Application for water supply connection.</td>
+                    <td data-label="Download"><a href="downloads/form19.pdf" class="download-btn">Download</a></td>
+                </tr>
+                <tr>
+                    <td data-label="Form Name">Scholarship Application Form</td>
+                    <td data-label="State/Central">Central</td>
+                    <td data-label="Short Description">Form for educational scholarships.</td>
+                    <td data-label="Download"><a href="downloads/form20.pdf" class="download-btn">Download</a></td>
+                </tr>
+                <tr>
+                    <td data-label="Form Name">Loan Application Form</td>
+                    <td data-label="State/Central">Central</td>
+                    <td data-label="Short Description">Application for government loans.</td>
+                    <td data-label="Download"><a href="downloads/form21.pdf" class="download-btn">Download</a></td>
+                </tr>
+                <tr>
+                    <td data-label="Form Name">Property Tax Form</td>
+                    <td data-label="State/Central">State</td>
+                    <td data-label="Short Description">Form for property tax payment.</td>
+                    <td data-label="Download"><a href="downloads/form22.pdf" class="download-btn">Download</a></td>
+                </tr>
+                <tr>
+                    <td data-label="Form Name">Health Insurance Form</td>
+                    <td data-label="State/Central">Central</td>
+                    <td data-label="Short Description">Application for Ayushman Bharat scheme.</td>
+                    <td data-label="Download"><a href="downloads/form23.pdf" class="download-btn">Download</a></td>
+                </tr>
+                <tr>
+                    <td data-label="Form Name">Maternity Leave Form</td>
+                    <td data-label="State/Central">Central</td>
+                    <td data-label="Short Description">Form for maternity leave application.</td>
+                    <td data-label="Download"><a href="downloads/form24.pdf" class="download-btn">Download</a></td>
+                </tr>
+                <tr>
+                    <td data-label="Form Name">Unemployment Allowance Form</td>
+                    <td data-label="State/Central">State</td>
+                    <td data-label="Short Description">Application for unemployment benefits.</td>
+                    <td data-label="Download"><a href="downloads/form25.pdf" class="download-btn">Download</a></td>
+                </tr>
+                <tr>
+                    <td data-label="Form Name">Senior Citizen Card Form</td>
+                    <td data-label="State/Central">State</td>
+                    <td data-label="Short Description">Form for senior citizen benefits card.</td>
+                    <td data-label="Download"><a href="downloads/form26.pdf" class="download-btn">Download</a></td>
+                </tr>
+                <tr>
+                    <td data-label="Form Name">Widow Pension Form</td>
+                    <td data-label="State/Central">State</td>
+                    <td data-label="Short Description">Application for widow pension.</td>
+                    <td data-label="Download"><a href="downloads/form27.pdf" class="download-btn">Download</a></td>
+                </tr>
+                <tr>
+                    <td data-label="Form Name">Agricultural Loan Form</td>
+                    <td data-label="State/Central">Central</td>
+                    <td data-label="Short Description">Form for agricultural loans.</td>
+                    <td data-label="Download"><a href="downloads/form28.pdf" class="download-btn">Download</a></td>
+                </tr>
+                <tr>
+                    <td data-label="Form Name">Business Licence Form</td>
+                    <td data-label="State/Central">State</td>
+                    <td data-label="Short Description">Application for business licence.</td>
+                    <td data-label="Download"><a href="downloads/form29.pdf" class="download-btn">Download</a></td>
+                </tr>
+                <tr>
+                    <td data-label="Form Name">Vehicle Registration Form</td>
+                    <td data-label="State/Central">State</td>
+                    <td data-label="Short Description">Form for vehicle registration.</td>
+                    <td data-label="Download"><a href="downloads/form30.pdf" class="download-btn">Download</a></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+    <footer>
+        <p>&copy; 2025 Indian Forms Portal</p>
+    </footer>
+    <script>
+        document.getElementById('searchInput').addEventListener('keyup', function() {
+            const filter = this.value.toLowerCase();
+            const rows = document.querySelectorAll('#formsTable tbody tr');
+            rows.forEach(row => {
+                const formName = row.cells[0].textContent.toLowerCase();
+                if (formName.includes(filter)) {
+                    row.style.display = '';
+                } else {
+                    row.style.display = 'none';
+                }
+            });
+        });
+    </script>
+</body>
+</html>
